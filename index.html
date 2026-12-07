@@ -12,7 +12,7 @@
 .field-photo-grid .photo{height:auto}
 .field-photo-grid .photo img{display:block;width:100%;height:auto}
 .field-photo-grid figcaption{font-size:.95rem;font-weight:650}
-@media(max-width:560px){.field-photo-grid{grid-template-columns:1fr}}
+.field-photo-grid .field-photo-portrait{grid-column:1/-1;justify-self:center;width:calc((100% - 1.25rem) / 2)}
 </style></head>
 <body><header><div class="wrap nav"><div class="brand"><span class="monogram">YY</span> Yichen Yao</div><nav aria-label="Portfolio sections"><a href="#field-video">Field video</a><a href="#work">Field robotics</a><a href="#field-photos">Field photos</a><a href="#contribution">My contribution</a></nav><span class="label"><i class="dot"></i> Engineering portfolio</span></div></header>
 <main><div class="wrap"><div class="hero"><div><div class="label"><i class="dot"></i> Robotics • Autonomy • AI</div><h1>Engineering autonomy<br><span>in the real world.</span></h1><p class="lead">I'm Yichen Yao. As a Field Robotics Engineer Intern at WellWit Robotics USA, I supported the deployment and commissioning of autonomous mobile robots in industrial warehouse environments.</p><a class="button" href="#field-video">Watch the field tests <span aria-hidden="true">↓</span></a></div><figure class="heroimg"><img src="field-commissioning.jpg" alt="Industrial mobile robot opened for field servicing with a laptop connected"><figcaption><strong>Industrial robot commissioning</strong>WellWit Robotics USA · Summer 2026</figcaption></figure></div><div class="metrics"><div class="metric"><b>21</b><span>AMRs / AGVs in deployment project</span></div><div class="metric"><b>On-site</b><span>Hands-on field engineering</span></div><div class="metric"><b>2026</b><span>Summer field robotics internship</span></div></div></div>
@@ -50,9 +50,8 @@
   <h3 id="field-photos-title">Field notes in photos</h3>
   <div class="field-photo-grid">
     <figure class="card"><button type="button" class="photo" aria-label="Enlarge photo: Autonomous forklift on the warehouse floor"><img src="./assets/wellwit/warehouse-forklift.webp" alt="An orange autonomous forklift with its forks extended in a warehouse aisle" loading="lazy" decoding="async"></button><figcaption>Autonomous forklift on the warehouse floor</figcaption></figure>
-    <figure class="card"><button type="button" class="photo" aria-label="Enlarge photo: Forklift mast and onboard hardware"><img src="./assets/wellwit/warehouse-forklift-mast.webp" alt="A vertical view of an orange autonomous forklift showing the mast and operator controls" loading="lazy" decoding="async"></button><figcaption>Forklift mast and onboard hardware</figcaption></figure>
     <figure class="card"><button type="button" class="photo" aria-label="Enlarge photo: At the deployment site"><img src="./assets/wellwit/warehouse-operator.webp" alt="Yichen wearing a high-visibility vest beside an orange mobile robot" loading="lazy" decoding="async"></button><figcaption>At the deployment site</figcaption></figure>
-    <figure class="card"><button type="button" class="photo" aria-label="Enlarge photo: WellWit Robotics office"><img src="./assets/wellwit/wellwit-office.webp" alt="Wellwit Robotics sign on the office door" loading="lazy" decoding="async"></button><figcaption>WellWit Robotics office</figcaption></figure>
+    <figure class="card field-photo-portrait"><button type="button" class="photo" aria-label="Enlarge photo: Forklift mast and onboard hardware"><img src="./assets/wellwit/warehouse-forklift-mast.webp" alt="A vertical view of an orange autonomous forklift showing the mast and operator controls" loading="lazy" decoding="async"></button><figcaption>Forklift mast and onboard hardware</figcaption></figure>
   </div>
 </div>
 </div></section>
